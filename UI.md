@@ -1,1 +1,1 @@
-The UI interface and storyboard is based off the user requirements outlined in issues
+The UI Mockup and storyboard is based off the user requirements outlined in issues
