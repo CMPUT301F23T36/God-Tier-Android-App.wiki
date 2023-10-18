@@ -1,0 +1,2 @@
+![43bc60453cf39b8f87eb579d572b9c2f](https://github.com/CMPUT301F23T36/God-Tier-Android-App/assets/89051502/7ac0ecc0-ddab-4495-81f9-a849d6a14208)
+The UI mockup based off the android app template from moqup. The user's definable actions are shown, including creating an account with unique username ID. The design is subject to changes during production, and will be updated as such.
